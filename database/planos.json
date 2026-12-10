@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nome": "Plano Musculação",
+        "preco": 99
+    },
+    {
+        "id": 2,
+        "nome": "Plano Crossfit",
+        "preco": 109
+    },
+    {
+        "id": 3,
+        "nome": "Plano Kick-Box",
+        "preco": 69
+    }
+]
