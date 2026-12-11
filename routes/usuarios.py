@@ -15,7 +15,8 @@ def cadastrar_usuario():
     for usuario in usuarios:
         if usuario["email"] == dado["email"]:
             return jsonify({"Erro": "Email ja existente"}), 409
-    usuarios.append(dado)
+    novo = {"nome": dado["nome"].strip(), "email": dado["email"].strip(), "senha": dado["senha"]}
+    usuarios.append(novo)
     salvar_dados(usuarios, arquivo="usuarios.json")
     return jsonify({"Mensagem": "Usuario cadastrado com sucesso"}), 201
 
@@ -27,5 +28,5 @@ def fazer_login():
     usuarios = ler_dados(arquivo="usuarios.json")
     for usuario in usuarios:
         if usuario["email"] == login["email"] and usuario["senha"] == login["senha"]:
-            return jsonify({"Messagem": "Login realizado com sucesso", "Conta": f"{usuario["nome"]}"}), 200
+            return jsonify({"Mensagem": "Login realizado com sucesso", "Conta": f"{usuario['nome']}"}), 200
     return jsonify({"Erro": "Credenciais incorretas"}), 401

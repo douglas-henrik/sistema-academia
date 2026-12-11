@@ -22,7 +22,7 @@ def validar_id(funcao):
     def wrapper(id, *args, **kwargs):
         if not id.isdigit():
             return jsonify({"Erro": "ID deve ser numerico"}), 400
-        return funcao(int(id), *args, *kwargs)
+        return funcao(int(id), *args, **kwargs)
     return wrapper
 
 # Middleware para validar o criação de planos
@@ -65,9 +65,9 @@ def validar_usuarios(funcao):
             return jsonify({"Erro": "Nome nao informado"}), 400
         if not isinstance(email, str) or not email.strip():
             return jsonify({"Erro": "Email nao informado"}), 400
-        nome, _, dominio = email.strip().partition("@") # Estou separando em partes _ recebe o @, e nome e domino recebe oque vem antes e depois
-        if not nome or not dominio:
-            return jsonify({"Erro": "Email invalido. Use: nome@dominio"})
+        antes, _, depois = email.strip().partition("@") # Estou separando em partes _ recebe o @, e antes e depois recebe oque vem antes e depois
+        if not antes or not depois:
+            return jsonify({"Erro": "Email invalido. Use: nome@dominio"}), 400
         if not isinstance(senha, str) or len(senha) < 6:
             return jsonify({"Erro": "Senha invalida, minimo de 6 caracteres"}), 400
         return funcao(*args, **kwargs)
