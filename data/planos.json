@@ -1,0 +1,23 @@
+[
+    {
+        "id": 4,
+        "nome": "Plano Gym",
+        "preco": 99.99,
+        "idade_minima": 15,
+        "modalidade": "musculacao"
+    },
+    {
+        "id": 5,
+        "nome": "Plano Fit",
+        "preco": 89.99,
+        "idade_minima": 15,
+        "modalidade": "crossfit"
+    },
+    {
+        "id": 6,
+        "nome": "Plano Box",
+        "preco": 59.99,
+        "idade_minima": 17,
+        "modalidade": "box"
+    }
+]

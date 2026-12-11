@@ -3,7 +3,7 @@ from pathlib import Path
 
 # Definindo os caminhos para os arquivos JSON
 BASE_DIR = Path(__file__).resolve().parent.parent # Voltando para pasta raiz
-PASTA_DATABASE = BASE_DIR / "database"
+PASTA_DATABASE = BASE_DIR / "data"
 
 # Função para ler os dados do JSON de planos
 def ler_dados(arquivo):

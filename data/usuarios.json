@@ -3,5 +3,10 @@
         "nome": "Douglas Henrique",
         "email": "douglas@gmail.com",
         "senha": "123456"
+    },
+    {
+        "nome": "Rafael Farias",
+        "email": "rafael@gmail.com",
+        "senha": "123456"
     }
 ]
