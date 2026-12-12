@@ -1,12 +1,27 @@
 [
     {
-        "nome": "Douglas Henrique",
+        "nome": "Douglas Henrique Medeiros Serrano de Araujo",
         "email": "douglas@gmail.com",
         "senha": "123456"
     },
     {
-        "nome": "Rafael Farias",
+        "nome": "Rafael Farias da Silva",
         "email": "rafael@gmail.com",
+        "senha": "123456"
+    },
+    {
+        "nome": "Jose Miguel da Silva Nobrega",
+        "email": "josemiguel@gmail.com",
+        "senha": "123456"
+    },
+    {
+        "nome": "Arthur Borges Queiroz",
+        "email": "arthur@gmail.com",
+        "senha": "123456"
+    },
+    {
+        "nome": "Marcos Wesley Sabino Wanderley Da Silva",
+        "email": "marcoswesley@gmail.com",
         "senha": "123456"
     }
 ]

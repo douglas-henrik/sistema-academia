@@ -30,6 +30,8 @@ def validar_planos(funcao):
     @wraps(funcao)
     def wrapper(*args, **kwargs):
         plano = request.get_json(silent=True) or {}
+        if not isinstance(plano, dict):
+            return jsonify({"Erro": "Corpo inválido. Use formato JSON"}), 400
         nome = plano.get("nome")
         preco = plano.get("preco")
         if not nome or not str(nome).strip():
@@ -44,11 +46,13 @@ def validar_idade_minima_modalidade(funcao):
     @wraps(funcao)
     def wrapper(*args, **kwargs):
         plano = request.get_json(silent=True) or {}
+        if not isinstance(plano, dict):
+            return jsonify({"Erro": "Corpo inválido. Use formato JSON"}), 400
         idade_minima = plano.get("idade_minima")
-        modalidade = str(plano.get("modalidade"))
+        modalidade = plano.get("modalidade")
         if not isinstance(idade_minima, int) or idade_minima < 15:
             return jsonify({"Erro": "Idade minima deve ser de 15 ou mais"}), 400
-        if not modalidade or modalidade.lower() not in MODALIDADES:
+        if not isinstance(modalidade, str) or modalidade.lower() not in MODALIDADES:
             return jsonify({"Erro": F"Modalidade invalida. Use: {MODALIDADES}"}), 400
         return funcao(*args, **kwargs)
     return wrapper
@@ -58,6 +62,8 @@ def validar_usuarios(funcao):
     @wraps(funcao)
     def wrapper(*args, **kwargs):
         usuario = request.get_json(silent=True) or {}
+        if not isinstance(usuario, dict):
+            return jsonify({"Erro": "Corpo inválido. Use formato JSON"}), 400
         nome = usuario.get("nome")
         email = usuario.get("email")
         senha = usuario.get("senha")
@@ -78,6 +84,8 @@ def validar_login(funcao):
     @wraps(funcao)
     def wrapper(*args, **kwargs):
         login = request.get_json(silent=True) or {}
+        if not isinstance(login, dict):
+            return jsonify({"Erro": "Corpo inválido. Use formato JSON"}), 400
         email = login.get("email")
         senha = login.get("senha")
         if not isinstance(email, str) or not email.strip():

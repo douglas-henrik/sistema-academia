@@ -12,10 +12,10 @@ CORS(app)
 @app.before_request
 def log_global():
     data_hora = datetime.now().strftime("%d/%m/%Y %H:%M:%S")
-    print(f"[{GRUPO}]")
+    print(f"[{GRUPO}] {data_hora} - {request.method} {request.path}")
 
 app.register_blueprint(planos_rotas)
 app.register_blueprint(usuarios_rotas)
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1",port=5000 ,debug=True)
+    app.run(host="127.0.0.1",port=5000)
