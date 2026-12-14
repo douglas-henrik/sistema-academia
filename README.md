@@ -169,7 +169,7 @@ Credenciais incorretas retornam `401`.
 
 ## Dados de teste
 
-`data/planos.json` contém 3 planos populados e `data/usuarios.json` contém os 5 integrantes do grupo. As senhas são fictícias, usadas apenas para teste.
+`data/planos.json` contém 5 planos populados e `data/usuarios.json` contém os 5 integrantes do grupo. As senhas são fictícias, usadas apenas para teste.
 
 ## Prints dos testes
 

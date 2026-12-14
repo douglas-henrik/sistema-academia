@@ -26,5 +26,12 @@
         "preco": 59.99,
         "idade_minima": 17,
         "modalidade": "jiu-jitsu"
+    },
+    {
+        "id": 8,
+        "nome": "Plano Muay-Thai",
+        "preco": 59.99,
+        "idade_minima": 17,
+        "modalidade": "muay-thai"
     }
 ]
