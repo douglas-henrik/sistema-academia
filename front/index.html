@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Academia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="aviso" role="status"></div>
+<header>
+  <div class="wrap">
+    <h1>Sistema Academia</h1>
+    <p>Consulte os planos disponíveis</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2 id="titulo-lista">Planos</h2>
+    <div class="lista" id="lista"><div class="vazio">Carregando…</div></div>
+  </section>
+
+  <aside>
+    <div class="caixa">
+      <h2 id="titulo-form">Cadastrar Plano</h2>
+      <label for="p-nome">Nome do Plano</label>
+      <input id="p-nome" type="text">
+      <label for="p-preco">Preço</label>
+      <input id="p-preco" type="number" step="0.01" min="0">
+      <label for="p-idade">Idade Mínima</label>
+      <input id="p-idade" type="number" min="0">
+      <label for="p-modalidade">Modalidade</label>
+      <select id="p-modalidade">
+        <option value="musculacao">Musculação</option>
+        <option value="crossfit">Crossfit</option>
+        <option value="box">Box</option>
+        <option value="jiu-jitsu">Jiu-Jitsu</option>
+        <option value="muay-thai">Muay-Thai</option>
+      </select>
+      <div class="botoes">
+        <button class="principal" id="btn-salvar">Salvar</button>
+        <button id="btn-cancelar" style="display:none">Cancelar edição</button>
+      </div>
+    </div>
+
+    <div class="caixa">
+      <h2>Login / Cadastro</h2>
+      <label for="u-nome">Nome (caso não tenha uma conta)</label>
+      <input id="u-nome" type="text">
+      <label for="u-email">E-mail</label>
+      <input id="u-email" type="email">
+      <label for="u-senha">Senha</label>
+      <input id="u-senha" type="password">
+      <div class="botoes">
+        <button class="principal" id="btn-login">Entrar</button>
+        <button id="btn-cadastrar">Cadastrar</button>
+      </div>
+    </div>
+  </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

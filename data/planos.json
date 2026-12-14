@@ -19,5 +19,12 @@
         "preco": 59.99,
         "idade_minima": 17,
         "modalidade": "box"
+    },
+    {
+        "id": 7,
+        "nome": "Plano Jiu-Jitsu",
+        "preco": 59.99,
+        "idade_minima": 17,
+        "modalidade": "jiu-jitsu"
     }
 ]
