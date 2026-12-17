@@ -206,3 +206,7 @@ Capturas dos testes feitas no cliente de API e do terminal, disponíveis na past
 ### Log no terminal com o nome do grupo
 
 ![Log no terminal](prints/Log%20no%20terminal.png)
+
+## Front-End
+
+O arquivo `front/index.html` carrega toda a parte da interface, ao abrir ele fará uma requisição a API do sistema. Por isso, para que tudo funcione, rode o servidor e depois abra/recarregue a interface.
